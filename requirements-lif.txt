@@ -1,0 +1,10 @@
+# Install a compatible PyTorch/torchvision CPU or CUDA build for the selected runtime.
+# Saved runs record the precise torch/CUDA/GPU versions; this is a dependency list.
+torch
+torchvision
+numpy
+pandas
+spikingjelly==0.0.0.0.14
+tonic==1.7.0
+h5py
+aedat

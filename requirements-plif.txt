@@ -1,0 +1,8 @@
+# Separate legacy environment for spikingjelly.clock_driven.
+# Match the chosen saved run's torch/torchvision versions and dataset API.
+torch
+torchvision
+numpy
+pandas
+matplotlib
+spikingjelly==0.0.0.0.12
