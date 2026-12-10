@@ -1,0 +1,9 @@
+dataset,model,T,epsilon_over_255,clean_spikes,attack_spikes,spike_increase_percent,attack_identity,source
+CIFAR-10,ResNet20,100,16,1675668286.0,2197099327.0,31.117796126864206,requires_original_run_configuration,raw/static_cifar10/layerwise_fgsm_resnet20_epsilon16_timestep.csv
+CIFAR-10,ResNet20,100,24,1675668286.0,2520829194.0,50.437244355652865,requires_original_run_configuration,raw/static_cifar10/layerwise_fgsm_resnet20_epsilon24_timestep.csv
+CIFAR-10,ResNet20,100,32,1675668286.0,2835440988.0,69.21254711864853,requires_original_run_configuration,raw/static_cifar10/layerwise_fgsm_resnet20_epsilon32_timestep.csv
+CIFAR-10,ResNet20,100,8,1675668286.0,1900872647.0,13.439674360465869,requires_original_run_configuration,raw/static_cifar10/layerwise_fgsm_resnet20_epsilon8_timestep.csv
+CIFAR-10,VGG5,100,16,85563746.0,110708024.0,29.38660259217729,requires_original_run_configuration,raw/static_cifar10/layerwise_fgsm_vgg5_epsilon16_timestep.csv
+CIFAR-10,VGG5,100,24,85563746.0,127741654.0,49.294134457367036,requires_original_run_configuration,raw/static_cifar10/layerwise_fgsm_vgg5_epsilon24_timestep.csv
+CIFAR-10,VGG5,100,32,85563746.0,146101162.0,70.75124550998504,requires_original_run_configuration,raw/static_cifar10/layerwise_fgsm_vgg5_epsilon32_timestep.csv
+CIFAR-10,VGG5,100,8,85563746.0,96022609.0,12.223474881522844,requires_original_run_configuration,raw/static_cifar10/layerwise_fgsm_vgg5_epsilon8_timestep.csv
