@@ -1,0 +1,146 @@
+[
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/000_pilot_manifest.json",
+    "repository_path": "results/raw/ncaltech101/clean_pilot_manifest.json",
+    "sha256": "26db31c0d09e835df28ee60cd386368bac760e4f47ec600a699ac655a66a3090"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/001_samples.csv",
+    "repository_path": "results/raw/ncaltech101/clean_pilot_samples.csv",
+    "sha256": "e31fcfb355e2c3b1e4e320d2d5c61d9f5ee5614ccfd37a0221757e07bc2ef197"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/008_run.json",
+    "repository_path": "results/raw/ncaltech101/resnet18_evaluation.json",
+    "sha256": "30f5f18e5679059edc0917dc749ecf5f5b3c4cce371db62900c50f67bbc0d3b4"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/009_samples.csv",
+    "repository_path": "results/raw/ncaltech101/resnet18_selector_samples.csv",
+    "sha256": "2ddd34029f68a791fe727a791bc735332075bfca90d2699891e8cf176aefcc55"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/010_run.json",
+    "repository_path": "results/raw/ncaltech101/resnet18_training.json",
+    "sha256": "6c319920e4507de224d5b72af40ce42fe335fd6645c482289e8cb0e950da71d2"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/013_run.json",
+    "repository_path": "results/raw/ncaltech101/simplenet_evaluation.json",
+    "sha256": "140fe7ff15fc2681c6aaf9b33ecd9d6e48f1350ffc7198285dd71676ffc792c6"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/014_samples.csv",
+    "repository_path": "results/raw/ncaltech101/simplenet_selector_samples.csv",
+    "sha256": "f87b54fb13f0b4442e776785ad4e254e518e5632d06b6ae290a06e978bce83b2"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/015_run.json",
+    "repository_path": "results/raw/ncaltech101/simplenet_training.json",
+    "sha256": "4f9f67199b25ce95b92513704b0b40d7d21c263c24f2f25288aba47c2655dfbc"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/024_run.json",
+    "repository_path": "results/raw/ncaltech101/vgg_plan_heads_evaluation.json",
+    "sha256": "f048262e2ec0aa426bd03863ac5bee824192008245f50dc8b50af7c4adfed0fa"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/025_samples.csv",
+    "repository_path": "results/raw/ncaltech101/vgg_plan_heads_samples.csv",
+    "sha256": "7fc3c941f11eaca3a5c0cb58b1296d916f4159c0ea2bb6caa1624fcb6e76fe4a"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/034_run.json",
+    "repository_path": "results/raw/ncaltech101/vgg_evaluation.json",
+    "sha256": "26d0d7ca263693893744591efa687ae4cdd66405d3d6fa2c18e8b262103357c8"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/035_samples.csv",
+    "repository_path": "results/raw/ncaltech101/vgg_selector_samples.csv",
+    "sha256": "8d49a224825c99503bfd477ee7c7e77ad4bd5dc3b4d5c30915e987c3925293ff"
+  },
+  {
+    "source_collection": "experiment_record_check_v2 (1).zip",
+    "source_entry": "records/037_run.json",
+    "repository_path": "results/raw/ncaltech101/vgg_training.json",
+    "sha256": "4897185e9f049e83761b2b51375f9debba2740180f1ded54282d45af2f05b8a0"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm.csv",
+    "sha256": "ea0f08594f0c2a543b10052a3ab25e107e53f04f41bfa7708659cf1f9753cf8f"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm_eq7.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm_eq7.csv",
+    "sha256": "e7719cec5f57fc8d307f429d85233da2cca4879e9338e38adce6ea8b31b6dbf4"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm_resnet20.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm_resnet20.csv",
+    "sha256": "44b97d0be53922c8edd829035d09aaa7ecda61355489b08b0b23aa5572f1a8f4"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm_resnet20_epsilon16_timestep.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm_resnet20_epsilon16_timestep.csv",
+    "sha256": "b13616d6dd31f5438eb9955c75dc4e85718ccf3356a07bf948ee71d702e36a26"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm_resnet20_epsilon24_timestep.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm_resnet20_epsilon24_timestep.csv",
+    "sha256": "4b053bad1c3dd3b3a4ee40db2713371f5bb9f4697a5330de2ec216a8c1472e43"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm_resnet20_epsilon32_timestep.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm_resnet20_epsilon32_timestep.csv",
+    "sha256": "6f7466567b825e6dd91e51b3ab4cd1ca78ab1742bda058fcf54f9ea866744462"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm_resnet20_epsilon8_timestep.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm_resnet20_epsilon8_timestep.csv",
+    "sha256": "01ebfb77f144a1bdfcd95cd2b360442c9bfdcbc5eb87cf3a3ea5da032d178f47"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm_vgg5_epsilon16_timestep.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm_vgg5_epsilon16_timestep.csv",
+    "sha256": "69c5e5ad024c8cf22e2a641371e2a275e491f876aa6b55aecefb91e4b683f26f"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm_vgg5_epsilon24_timestep.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm_vgg5_epsilon24_timestep.csv",
+    "sha256": "0e1c7cdb4639671f5f24877144e923e3f4b3aa0c53b3197e66cc6fad2b582c60"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm_vgg5_epsilon32_timestep.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm_vgg5_epsilon32_timestep.csv",
+    "sha256": "f23c3ec15d7760e017f6eef40948305c98c1da74ca21cb8ae24c03c98b1eb34e"
+  },
+  {
+    "source_collection": "cifar10_static_records.zip",
+    "source_entry": "records/layerwise_fgsm_vgg5_epsilon8_timestep.csv",
+    "repository_path": "results/raw/static_cifar10/layerwise_fgsm_vgg5_epsilon8_timestep.csv",
+    "sha256": "098b085e18882ea2047ff52e072fba6a75884718a5281e64091a30ac0c8b519f"
+  }
+]

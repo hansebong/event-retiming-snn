@@ -1,0 +1,17 @@
+{
+  "source_entries_verified": 219,
+  "extracted_notebook_scripts_verified": 25,
+  "raw_result_files_verified": 24,
+  "ncaltech_summary_rows": 15,
+  "static_summary_rows": 8,
+  "checks": [
+    "SHA-256 preservation",
+    "N-Caltech101 per-sample spike ratios",
+    "61 unique sample indices per group",
+    "selector split 24/16/61 and zero intersections",
+    "same selector split for three models",
+    "selector victim backward = 0",
+    "100 static timesteps per file"
+  ],
+  "validation_scope": "saved files and arithmetic; model execution requires experiment runtime"
+}

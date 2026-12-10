@@ -1,0 +1,1641 @@
+{
+  "source_archive": "event_retiming_source_bundle.zip",
+  "archive_sha256": "c6e9565523f10f583e9521a4df62ab8a4692e2f4fe628ef70b973b4f3d4cf552",
+  "export_incomplete": false,
+  "original_file_count": 219,
+  "files": [
+    {
+      "source_archive_path": "colab_version2/COLAB_aligned_dagger.md",
+      "repository_path": "colab_version2/COLAB_aligned_dagger.md",
+      "sha256": "ad7d21226dc97c706c6083202b74b73f47d1e8614ae75eab2d4a42c4ac4ead3a",
+      "bytes": 7412
+    },
+    {
+      "source_archive_path": "colab_version2/COLAB_cifar_dagger.md",
+      "repository_path": "colab_version2/COLAB_cifar_dagger.md",
+      "sha256": "b5d05df1c6e46527f6656c4affd50e895bfc6b285b5385440476e7b795dd8449",
+      "bytes": 3133
+    },
+    {
+      "source_archive_path": "colab_version2/COLAB_diagnose_retiming.md",
+      "repository_path": "colab_version2/COLAB_diagnose_retiming.md",
+      "sha256": "4c96b9088ab852708561a1597f9153f909b7ce05d03fa2d4b61f81bcf7c01048",
+      "bytes": 7965
+    },
+    {
+      "source_archive_path": "colab_version2/COLAB_plan_heads.md",
+      "repository_path": "colab_version2/COLAB_plan_heads.md",
+      "sha256": "39f771c1951e07a20ae425edc4672e55e6fef84eb8aab04ad7364ab041b0cd16",
+      "bytes": 5707
+    },
+    {
+      "source_archive_path": "colab_version2/COLAB_teacher_spikes.md",
+      "repository_path": "colab_version2/COLAB_teacher_spikes.md",
+      "sha256": "4a97c58a1d55485b9dad69039f6280279dc8e6aec881e6590e1ef326af5f9c0b",
+      "bytes": 6413
+    },
+    {
+      "source_archive_path": "colab_version2/attack_eval.py",
+      "repository_path": "colab_version2/attack_eval.py",
+      "sha256": "1d0060116566a7b41c6f5b98b936899aea36d4540857e853ea54a96248eaa7a1",
+      "bytes": 12418
+    },
+    {
+      "source_archive_path": "colab_version2/audit_aligned_imitation (1).py",
+      "repository_path": "colab_version2/audit_aligned_imitation.py",
+      "sha256": "4fe677f1fae1b14e68eafa702a9a4405d84719fff1a03e0c073701c87ef0e000",
+      "bytes": 6687
+    },
+    {
+      "source_archive_path": "colab_version2/audit_aligned_imitation.py",
+      "repository_path": "colab_version2/audit_aligned_imitation.py",
+      "sha256": "4fe677f1fae1b14e68eafa702a9a4405d84719fff1a03e0c073701c87ef0e000",
+      "bytes": 6687
+    },
+    {
+      "source_archive_path": "colab_version2/audit_aligned_validation (1).py",
+      "repository_path": "colab_version2/audit_aligned_validation.py",
+      "sha256": "fd3e88de63f268e41970558578dd4dfa2bfadeb62c0ab7cfc7ca537a4d914413",
+      "bytes": 10386
+    },
+    {
+      "source_archive_path": "colab_version2/audit_aligned_validation.py",
+      "repository_path": "colab_version2/audit_aligned_validation.py",
+      "sha256": "fd3e88de63f268e41970558578dd4dfa2bfadeb62c0ab7cfc7ca537a4d914413",
+      "bytes": 10386
+    },
+    {
+      "source_archive_path": "colab_version2/audit_batch_imitation.py",
+      "repository_path": "colab_version2/audit_batch_imitation.py",
+      "sha256": "a91ac48eb0314baf1388793dd332fe0f4265edb76358b0774839b12e186db977",
+      "bytes": 8359
+    },
+    {
+      "source_archive_path": "colab_version2/check_capacity_cap (1).py",
+      "repository_path": "colab_version2/check_capacity_cap.py",
+      "sha256": "f925c3c6c310ad357c1533d7fe7ed32cba2c67c7b91221a109110e7197ab2344",
+      "bytes": 9974
+    },
+    {
+      "source_archive_path": "colab_version2/check_capacity_cap.py",
+      "repository_path": "colab_version2/check_capacity_cap.py",
+      "sha256": "f925c3c6c310ad357c1533d7fe7ed32cba2c67c7b91221a109110e7197ab2344",
+      "bytes": 9974
+    },
+    {
+      "source_archive_path": "colab_version2/check_finite_teacher (1).py",
+      "repository_path": "colab_version2/check_finite_teacher.py",
+      "sha256": "49141b0c912199de811385df36afca59c841832e00e117ab19e1f0af3bd60798",
+      "bytes": 13079
+    },
+    {
+      "source_archive_path": "colab_version2/check_finite_teacher.py",
+      "repository_path": "colab_version2/check_finite_teacher.py",
+      "sha256": "49141b0c912199de811385df36afca59c841832e00e117ab19e1f0af3bd60798",
+      "bytes": 13079
+    },
+    {
+      "source_archive_path": "colab_version2/check_nmnist_verified_teacher (1).py",
+      "repository_path": "colab_version2/check_nmnist_verified_teacher.py",
+      "sha256": "4e982849a77392343a7548a957e75ab7a85096585a4e181519803c4256907e55",
+      "bytes": 9265
+    },
+    {
+      "source_archive_path": "colab_version2/check_nmnist_verified_teacher.py",
+      "repository_path": "colab_version2/check_nmnist_verified_teacher.py",
+      "sha256": "4e982849a77392343a7548a957e75ab7a85096585a4e181519803c4256907e55",
+      "bytes": 9265
+    },
+    {
+      "source_archive_path": "colab_version2/check_vgg_source_cap (1).py",
+      "repository_path": "colab_version2/check_vgg_source_cap.py",
+      "sha256": "a778db7fc17ae7d0e8f60055d6f7e6dd2c515ec65fea81a0e7536c845e19f66d",
+      "bytes": 8362
+    },
+    {
+      "source_archive_path": "colab_version2/check_vgg_source_cap.py",
+      "repository_path": "colab_version2/check_vgg_source_cap.py",
+      "sha256": "a778db7fc17ae7d0e8f60055d6f7e6dd2c515ec65fea81a0e7536c845e19f66d",
+      "bytes": 8362
+    },
+    {
+      "source_archive_path": "colab_version2/collect_oracle.py",
+      "repository_path": "colab_version2/collect_oracle.py",
+      "sha256": "0d835a21185a3945e8c15864445da1eb9f0ccc8ddcbf6344a8bb1de6fbc714d2",
+      "bytes": 6066
+    },
+    {
+      "source_archive_path": "colab_version2/continue_nmnist_measured (1).py",
+      "repository_path": "colab_version2/continue_nmnist_measured.py",
+      "sha256": "7e729569f32f2c025bd4ce7e0e105493ab51c31ea4bd85c9ce43eea32c15552d",
+      "bytes": 12249
+    },
+    {
+      "source_archive_path": "colab_version2/continue_nmnist_measured.py",
+      "repository_path": "colab_version2/continue_nmnist_measured.py",
+      "sha256": "7e729569f32f2c025bd4ce7e0e105493ab51c31ea4bd85c9ce43eea32c15552d",
+      "bytes": 12249
+    },
+    {
+      "source_archive_path": "colab_version2/data.py",
+      "repository_path": "colab_version2/data.py",
+      "sha256": "dc15c65eefb3ab63fa698fed32ccd7d4584de26c7829d399494b12839ee8f035",
+      "bytes": 12227
+    },
+    {
+      "source_archive_path": "colab_version2/diagnose_nmnist_vgg_steps (1).py",
+      "repository_path": "colab_version2/diagnose_nmnist_vgg_steps.py",
+      "sha256": "7c355e609a18d21e73b30068f23521e7a0c256fb28e8516cf7d63d784a695185",
+      "bytes": 9462
+    },
+    {
+      "source_archive_path": "colab_version2/diagnose_nmnist_vgg_steps.py",
+      "repository_path": "colab_version2/diagnose_nmnist_vgg_steps.py",
+      "sha256": "7c355e609a18d21e73b30068f23521e7a0c256fb28e8516cf7d63d784a695185",
+      "bytes": 9462
+    },
+    {
+      "source_archive_path": "colab_version2/diagnose_retiming.before_teacher_update.py",
+      "repository_path": "colab_version2/diagnose_retiming.before_teacher_update.py",
+      "sha256": "72c1165f6de499e992d3aaa10028311f4792cac500739d7fc75c5e32e4a3fa03",
+      "bytes": 23321
+    },
+    {
+      "source_archive_path": "colab_version2/diagnose_retiming.py",
+      "repository_path": "colab_version2/diagnose_retiming.py",
+      "sha256": "72c1165f6de499e992d3aaa10028311f4792cac500739d7fc75c5e32e4a3fa03",
+      "bytes": 23321
+    },
+    {
+      "source_archive_path": "colab_version2/diagnose_retiming_teacher_update (1).py",
+      "repository_path": "colab_version2/diagnose_retiming_teacher_update.py",
+      "sha256": "72c1165f6de499e992d3aaa10028311f4792cac500739d7fc75c5e32e4a3fa03",
+      "bytes": 23321
+    },
+    {
+      "source_archive_path": "colab_version2/diagnose_retiming_teacher_update.py",
+      "repository_path": "colab_version2/diagnose_retiming_teacher_update.py",
+      "sha256": "72c1165f6de499e992d3aaa10028311f4792cac500739d7fc75c5e32e4a3fa03",
+      "bytes": 23321
+    },
+    {
+      "source_archive_path": "colab_version2/diagnose_vgg_mechanism.py",
+      "repository_path": "colab_version2/diagnose_vgg_mechanism.py",
+      "sha256": "aa42d07ce1a5abf8f2c3c854e870aa81be8651786964f754d040f92356e130b1",
+      "bytes": 20904
+    },
+    {
+      "source_archive_path": "colab_version2/eval_capacity_selector (1).py",
+      "repository_path": "colab_version2/eval_capacity_selector.py",
+      "sha256": "77b73a2734a0a7f8143cf4d8f862710c2f1f277ca715541f7f3447feab193692",
+      "bytes": 11232
+    },
+    {
+      "source_archive_path": "colab_version2/eval_capacity_selector.py",
+      "repository_path": "colab_version2/eval_capacity_selector.py",
+      "sha256": "77b73a2734a0a7f8143cf4d8f862710c2f1f277ca715541f7f3447feab193692",
+      "bytes": 11232
+    },
+    {
+      "source_archive_path": "colab_version2/eval_frozen_plan_heads (1).py",
+      "repository_path": "colab_version2/eval_frozen_plan_heads.py",
+      "sha256": "e03a8d75d5a84c82afc231dd2d7988870001845b6004489669d3d76db87fc2d1",
+      "bytes": 9548
+    },
+    {
+      "source_archive_path": "colab_version2/eval_frozen_plan_heads.py",
+      "repository_path": "colab_version2/eval_frozen_plan_heads.py",
+      "sha256": "e03a8d75d5a84c82afc231dd2d7988870001845b6004489669d3d76db87fc2d1",
+      "bytes": 9548
+    },
+    {
+      "source_archive_path": "colab_version2/eval_fullquota_dagger_subset.py",
+      "repository_path": "colab_version2/eval_fullquota_dagger_subset.py",
+      "sha256": "30a3de332cf3ab301ddce403f9fdf0460a3a309b402f7a3d5690480518920351",
+      "bytes": 13580
+    },
+    {
+      "source_archive_path": "colab_version2/eval_nmnist_subset.py",
+      "repository_path": "colab_version2/eval_nmnist_subset.py",
+      "sha256": "2aa40b09d12f9900957100ef50d51c3fb052c2af331758520905692ceaf144e9",
+      "bytes": 14741
+    },
+    {
+      "source_archive_path": "colab_version2/finetune_plan_heads (1).py",
+      "repository_path": "colab_version2/finetune_plan_heads.py",
+      "sha256": "c778298662e012ddc5a5b6b8bc1e20f470901610b84001ade9fe1d514047419a",
+      "bytes": 16558
+    },
+    {
+      "source_archive_path": "colab_version2/finetune_plan_heads.py",
+      "repository_path": "colab_version2/finetune_plan_heads.py",
+      "sha256": "c778298662e012ddc5a5b6b8bc1e20f470901610b84001ade9fe1d514047419a",
+      "bytes": 16558
+    },
+    {
+      "source_archive_path": "colab_version2/lif_resnet18.py",
+      "repository_path": "colab_version2/lif_resnet18.py",
+      "sha256": "bd2ee82aed738f2bbbe394de6ba225c4ec84794646ff90dc8e55edf3fe659088",
+      "bytes": 4220
+    },
+    {
+      "source_archive_path": "colab_version2/lif_simplenet.py",
+      "repository_path": "colab_version2/lif_simplenet.py",
+      "sha256": "1be619ab3f0e5061056a0de8005df79b8c4b485e307c3e324395ee3b91c453b4",
+      "bytes": 1882
+    },
+    {
+      "source_archive_path": "colab_version2/lif_vggsnn.py",
+      "repository_path": "colab_version2/lif_vggsnn.py",
+      "sha256": "9d879e2e288779594fb99c3030c890ed900df8bde38bfa12b7ce66c4a45dd449",
+      "bytes": 2569
+    },
+    {
+      "source_archive_path": "colab_version2/pilot_optional_moves.py",
+      "repository_path": "colab_version2/pilot_optional_moves.py",
+      "sha256": "e508f9f6799c381cdec76aa442d60a8efb59cf05aefb4fee711e4706561be829",
+      "bytes": 27926
+    },
+    {
+      "source_archive_path": "colab_version2/probe_fullquota_teacher.py",
+      "repository_path": "colab_version2/probe_fullquota_teacher.py",
+      "sha256": "ec31b71ba63b8c1c70c130db3acb21792d9ad276de31c8749e133b70bd2460d3",
+      "bytes": 14851
+    },
+    {
+      "source_archive_path": "colab_version2/probe_nested_prefix.py",
+      "repository_path": "colab_version2/probe_nested_prefix.py",
+      "sha256": "b74440aa3b5771114128740cadbd064b1e4f4d2b234161f21273d56f943932d6",
+      "bytes": 12484
+    },
+    {
+      "source_archive_path": "colab_version2/probe_resnet_capacity (1).py",
+      "repository_path": "colab_version2/probe_resnet_capacity.py",
+      "sha256": "d63c399a097b9c72de89ec242bede3bb38c6add7d8a9a331ace5f45f51aeef81",
+      "bytes": 9408
+    },
+    {
+      "source_archive_path": "colab_version2/probe_resnet_capacity.py",
+      "repository_path": "colab_version2/probe_resnet_capacity.py",
+      "sha256": "d63c399a097b9c72de89ec242bede3bb38c6add7d8a9a331ace5f45f51aeef81",
+      "bytes": 9408
+    },
+    {
+      "source_archive_path": "colab_version2/probe_vgg_destinations.py",
+      "repository_path": "colab_version2/probe_vgg_destinations.py",
+      "sha256": "5511bd6470fa9fae61762bfedff727e5baa295abab69fa7bb573eeadf7a8a5da",
+      "bytes": 20494
+    },
+    {
+      "source_archive_path": "colab_version2/retiming.py",
+      "repository_path": "colab_version2/retiming.py",
+      "sha256": "ef1c8c04ab21080626f3d6034cc367e76797014a53d7254c7f53366414a1ac9f",
+      "bytes": 11692
+    },
+    {
+      "source_archive_path": "colab_version2/run_aligned_dagger (1).py",
+      "repository_path": "colab_version2/run_aligned_dagger.py",
+      "sha256": "f96ef0a2fe9985b1c6b3be43207eb92d92267347c232dcb3dea4b2367554ca18",
+      "bytes": 22850
+    },
+    {
+      "source_archive_path": "colab_version2/run_aligned_dagger.py",
+      "repository_path": "colab_version2/run_aligned_dagger.py",
+      "sha256": "f96ef0a2fe9985b1c6b3be43207eb92d92267347c232dcb3dea4b2367554ca18",
+      "bytes": 22850
+    },
+    {
+      "source_archive_path": "colab_version2/run_capacity_dagger (1).py",
+      "repository_path": "colab_version2/run_capacity_dagger.py",
+      "sha256": "fc60c8a26f2706834ec1e7e619ecd6a317ee86690d3ef7691e412ad49067550d",
+      "bytes": 6452
+    },
+    {
+      "source_archive_path": "colab_version2/run_capacity_dagger.py",
+      "repository_path": "colab_version2/run_capacity_dagger.py",
+      "sha256": "fc60c8a26f2706834ec1e7e619ecd6a317ee86690d3ef7691e412ad49067550d",
+      "bytes": 6452
+    },
+    {
+      "source_archive_path": "colab_version2/run_cifar_colab.py",
+      "repository_path": "colab_version2/run_cifar_colab.py",
+      "sha256": "7beb5546a87c967b5283c8bcaac49e68f4d6ecda4847a35763fdbd25f643afc5",
+      "bytes": 6426
+    },
+    {
+      "source_archive_path": "colab_version2/run_gesture_v2.py",
+      "repository_path": "colab_version2/run_gesture_v2.py",
+      "sha256": "2ed541d29e7051a577958bb81b3f0e7a570ef5e70594f9f8972f6d3feb33d45f",
+      "bytes": 5989
+    },
+    {
+      "source_archive_path": "colab_version2/run_nmnist_plan_heads (1).py",
+      "repository_path": "colab_version2/run_nmnist_plan_heads.py",
+      "sha256": "27a97a081433f279c23d164456c6687c2f00299c3a969f0adee394e09824da45",
+      "bytes": 21644
+    },
+    {
+      "source_archive_path": "colab_version2/run_nmnist_plan_heads.py",
+      "repository_path": "colab_version2/run_nmnist_plan_heads.py",
+      "sha256": "27a97a081433f279c23d164456c6687c2f00299c3a969f0adee394e09824da45",
+      "bytes": 21644
+    },
+    {
+      "source_archive_path": "colab_version2/run_nmnist_selected_model.py",
+      "repository_path": "colab_version2/run_nmnist_selected_model.py",
+      "sha256": "b01d833d13cc8c89f8885941bbb9934fab93d95e3f542c07f85daf64ea7ec123",
+      "bytes": 7342
+    },
+    {
+      "source_archive_path": "colab_version2/run_resnet_plan_heads (1).py",
+      "repository_path": "colab_version2/run_resnet_plan_heads.py",
+      "sha256": "3b1bc73f6f9f31b23cdd7a5c12a4cd5ab4ab6ee858d36eef6909f035a7659c27",
+      "bytes": 16322
+    },
+    {
+      "source_archive_path": "colab_version2/run_resnet_plan_heads.py",
+      "repository_path": "colab_version2/run_resnet_plan_heads.py",
+      "sha256": "3b1bc73f6f9f31b23cdd7a5c12a4cd5ab4ab6ee858d36eef6909f035a7659c27",
+      "bytes": 16322
+    },
+    {
+      "source_archive_path": "colab_version2/run_strong.py",
+      "repository_path": "colab_version2/run_strong.py",
+      "sha256": "faae3196cca023141760ea9f31e0f425b338d802d8ac0960dda83ff440aceb32",
+      "bytes": 9772
+    },
+    {
+      "source_archive_path": "colab_version2/selector.py",
+      "repository_path": "colab_version2/selector.py",
+      "sha256": "8240a94fafeac74e04acdd1a7920724db878eae99e269dd9527d3f0a2076ace1",
+      "bytes": 6096
+    },
+    {
+      "source_archive_path": "colab_version2/test_aligned_dagger.py",
+      "repository_path": "colab_version2/test_aligned_dagger.py",
+      "sha256": "7d38901566e66d4e3bb5a2b8eb934a5e3a1b112955132fab716503a9b3fbe278",
+      "bytes": 5971
+    },
+    {
+      "source_archive_path": "colab_version2/test_aligned_imitation.py",
+      "repository_path": "colab_version2/test_aligned_imitation.py",
+      "sha256": "7eb15c2e89a59540b7dc60dddefc0f202768b1729288494562489c297a654ff5",
+      "bytes": 3032
+    },
+    {
+      "source_archive_path": "colab_version2/test_aligned_validation.py",
+      "repository_path": "colab_version2/test_aligned_validation.py",
+      "sha256": "6d52a37d56ae46463c1d579cf55649889c3b42e363cd5f20f340ba007680147f",
+      "bytes": 2129
+    },
+    {
+      "source_archive_path": "colab_version2/test_batch_corrected_dagger.py",
+      "repository_path": "colab_version2/test_batch_corrected_dagger.py",
+      "sha256": "b8c8489a257c1fb54a78aaac8fc5622bc8415f4581abcb654ae46fdfedd646ab",
+      "bytes": 7839
+    },
+    {
+      "source_archive_path": "colab_version2/test_batch_imitation.py",
+      "repository_path": "colab_version2/test_batch_imitation.py",
+      "sha256": "8a80dfe7f0e29f5a7cc39c13e5264fb29c923bfdcdf5be592e8c89946381ffc3",
+      "bytes": 4183
+    },
+    {
+      "source_archive_path": "colab_version2/test_capacity_cap.py",
+      "repository_path": "colab_version2/test_capacity_cap.py",
+      "sha256": "775b2077d96ef9b3c630a5a452993af88cec4c5035c197d1e7d9420d3f5eda38",
+      "bytes": 1920
+    },
+    {
+      "source_archive_path": "colab_version2/test_capacity_dagger.py",
+      "repository_path": "colab_version2/test_capacity_dagger.py",
+      "sha256": "106abe3242ac199b365699c9d018043234ff7c4dd25acd3f6e31855b44ab482a",
+      "bytes": 4201
+    },
+    {
+      "source_archive_path": "colab_version2/test_capacity_selector.py",
+      "repository_path": "colab_version2/test_capacity_selector.py",
+      "sha256": "c43056b00ec6c0001ad34e5973e04fd97066fbf9c2939eb1706ce4d8e71a920c",
+      "bytes": 6391
+    },
+    {
+      "source_archive_path": "colab_version2/test_diagnose_retiming.py",
+      "repository_path": "colab_version2/test_diagnose_retiming.py",
+      "sha256": "de9af469251e1b9f5b85a3a02207b78e8ef13439a093edd5c9368b8dbd14864f",
+      "bytes": 9741
+    },
+    {
+      "source_archive_path": "colab_version2/test_finite_teacher.py",
+      "repository_path": "colab_version2/test_finite_teacher.py",
+      "sha256": "5fd458858ece672f93105d9531dfb8042db995a00ab18face571f59fb8657741",
+      "bytes": 3690
+    },
+    {
+      "source_archive_path": "colab_version2/test_frozen_plan_heads.py",
+      "repository_path": "colab_version2/test_frozen_plan_heads.py",
+      "sha256": "622a7953b0ef913b92462aa9160eaebadb82035121c18f92b642bdc57baeab72",
+      "bytes": 6621
+    },
+    {
+      "source_archive_path": "colab_version2/test_fullquota_dagger.py",
+      "repository_path": "colab_version2/test_fullquota_dagger.py",
+      "sha256": "1567de42ef4b9e158c72741d0aed44386d0a85bcd98ac0426a1485aa91281f9a",
+      "bytes": 9311
+    },
+    {
+      "source_archive_path": "colab_version2/test_fullquota_dagger_subset.py",
+      "repository_path": "colab_version2/test_fullquota_dagger_subset.py",
+      "sha256": "edfc397d1739e1356bf3d2de3feaaf647677349f4f03fc9967bff3876f6a4f44",
+      "bytes": 5173
+    },
+    {
+      "source_archive_path": "colab_version2/test_fullquota_teacher.py",
+      "repository_path": "colab_version2/test_fullquota_teacher.py",
+      "sha256": "eac27a41f02ba2839b1bdfbbcd6b269bc93c08d3ab4388c39858f4e4850bb31a",
+      "bytes": 4235
+    },
+    {
+      "source_archive_path": "colab_version2/test_nested_prefix.py",
+      "repository_path": "colab_version2/test_nested_prefix.py",
+      "sha256": "ceaa9edd6ae3e6765077d1b208f88752a6576d5ece68399f4582a63245dea87b",
+      "bytes": 5047
+    },
+    {
+      "source_archive_path": "colab_version2/test_nmnist_measured.py",
+      "repository_path": "colab_version2/test_nmnist_measured.py",
+      "sha256": "ab6f853c13de8b8ff20a9223d155e980dfb29e346c310f87b2218c47f1a15dcd",
+      "bytes": 5456
+    },
+    {
+      "source_archive_path": "colab_version2/test_nmnist_plan_heads.py",
+      "repository_path": "colab_version2/test_nmnist_plan_heads.py",
+      "sha256": "09ce68ade7149017ce18cc7cd0f9d75c053f9d291637e7b4ebaf6d1b25e1ec2d",
+      "bytes": 6627
+    },
+    {
+      "source_archive_path": "colab_version2/test_nmnist_selected_model.py",
+      "repository_path": "colab_version2/test_nmnist_selected_model.py",
+      "sha256": "ca13db98eb711907b0d6fa3b1d50d1877de88d33cd9b6a7d0a09eb4aab2c3374",
+      "bytes": 6118
+    },
+    {
+      "source_archive_path": "colab_version2/test_nmnist_subset.py",
+      "repository_path": "colab_version2/test_nmnist_subset.py",
+      "sha256": "7f2c7309729b4f2c5d0d375cf29617a2234ba070e3a31cc965832635618e0c99",
+      "bytes": 5506
+    },
+    {
+      "source_archive_path": "colab_version2/test_nmnist_verified_teacher.py",
+      "repository_path": "colab_version2/test_nmnist_verified_teacher.py",
+      "sha256": "e68c831d6e9c57e4ce75f0f89866cf1104a86b9ad761a86357f00535c27b5753",
+      "bytes": 2272
+    },
+    {
+      "source_archive_path": "colab_version2/test_nmnist_vgg_steps.py",
+      "repository_path": "colab_version2/test_nmnist_vgg_steps.py",
+      "sha256": "ff9ccd5c0ce7003ccbf0e2b3345c6b25b5508479c2ea8a68f4f8a52e98fd37be",
+      "bytes": 3364
+    },
+    {
+      "source_archive_path": "colab_version2/test_optional_moves.py",
+      "repository_path": "colab_version2/test_optional_moves.py",
+      "sha256": "aeb07ca051a89f2722c4422045f93d2861647d5797fac08061dd3f479e315089",
+      "bytes": 8123
+    },
+    {
+      "source_archive_path": "colab_version2/test_plan_heads.py",
+      "repository_path": "colab_version2/test_plan_heads.py",
+      "sha256": "fcdd0db59a1c66660cc4a71f2157eafeab817903346ee78a8fd8ff14a693398e",
+      "bytes": 6720
+    },
+    {
+      "source_archive_path": "colab_version2/test_preserved_actions.py",
+      "repository_path": "colab_version2/test_preserved_actions.py",
+      "sha256": "b22598a879196b2ef2f596ee8d2edef6761906042e939a3d536b511d7925caa3",
+      "bytes": 7954
+    },
+    {
+      "source_archive_path": "colab_version2/test_resnet_capacity_probe.py",
+      "repository_path": "colab_version2/test_resnet_capacity_probe.py",
+      "sha256": "dd2e3bb13fb8bbe4f02f59ec40ba5e25e4d01e24ad182c4699b8d9dfc4dee302",
+      "bytes": 4993
+    },
+    {
+      "source_archive_path": "colab_version2/test_resnet_plan_heads.py",
+      "repository_path": "colab_version2/test_resnet_plan_heads.py",
+      "sha256": "de964dc1157b419544524cf340b3013becb077d4386b95149425a6c3b944cb1c",
+      "bytes": 12090
+    },
+    {
+      "source_archive_path": "colab_version2/test_v2.py",
+      "repository_path": "colab_version2/test_v2.py",
+      "sha256": "58d4129c4322d73c04cbced1e3b62af416983a3c2f2c8b9317d6ecbcf8fcde99",
+      "bytes": 9532
+    },
+    {
+      "source_archive_path": "colab_version2/test_vgg_destinations.py",
+      "repository_path": "colab_version2/test_vgg_destinations.py",
+      "sha256": "607a396a9808568d236485234a7a2012859cf7b97b7c22ce64c57149c53ebed0",
+      "bytes": 7848
+    },
+    {
+      "source_archive_path": "colab_version2/test_vgg_mechanism.py",
+      "repository_path": "colab_version2/test_vgg_mechanism.py",
+      "sha256": "31121006bc0305e24f16e519120c03924c39d3bc8cd4cc096028feb7dc2153a2",
+      "bytes": 6562
+    },
+    {
+      "source_archive_path": "colab_version2/test_vgg_source_cap.py",
+      "repository_path": "colab_version2/test_vgg_source_cap.py",
+      "sha256": "e7e70afdade66ec3b7fe0a79a57068ac6c1109564ab2afaf50cc2d714da0220a",
+      "bytes": 2609
+    },
+    {
+      "source_archive_path": "colab_version2/time_order_probe.py",
+      "repository_path": "colab_version2/time_order_probe.py",
+      "sha256": "22d6fa80700661e6332cfcf51a7ce25bc3c2369419e2d35fa7a330abbeb61dd1",
+      "bytes": 7536
+    },
+    {
+      "source_archive_path": "colab_version2/train_batch_corrected_dagger.py",
+      "repository_path": "colab_version2/train_batch_corrected_dagger.py",
+      "sha256": "fb46c2f78ed47a329f9e0ce55b286b16c971ae1345ca3b1544ce593d2abe0abf",
+      "bytes": 20733
+    },
+    {
+      "source_archive_path": "colab_version2/train_fullquota_dagger.py",
+      "repository_path": "colab_version2/train_fullquota_dagger.py",
+      "sha256": "9494fe6ead20628aad9032dceb9eeee0b39b8260fc035e10a34f85a30fba263c",
+      "bytes": 23854
+    },
+    {
+      "source_archive_path": "colab_version2/train_preserved_actions.py",
+      "repository_path": "colab_version2/train_preserved_actions.py",
+      "sha256": "ebf7da8920e5f1fd007a63b0c94f4a53776462b7c963faff32cd1c6d2b20d81b",
+      "bytes": 21725
+    },
+    {
+      "source_archive_path": "colab_version2/train_selector.py",
+      "repository_path": "colab_version2/train_selector.py",
+      "sha256": "efd7165d0d20f317d91f67b7bd4de8961b80c0c631de7928b3cef79d2330ae7e",
+      "bytes": 6965
+    },
+    {
+      "source_archive_path": "colab_version2/train_victim.py",
+      "repository_path": "colab_version2/train_victim.py",
+      "sha256": "3f59ab7b90ba3e7ba364bf96d70df5dd58351f714215cd64c560e281b8b13a30",
+      "bytes": 7769
+    },
+    {
+      "source_archive_path": "colab_version2/victim.py",
+      "repository_path": "colab_version2/victim.py",
+      "sha256": "a5e5d1762bdf199341b65437cef67ba9356322caf10ceaf4eb625d9771316816",
+      "bytes": 13785
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/attack_eval.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/attack_eval.py",
+      "sha256": "1d0060116566a7b41c6f5b98b936899aea36d4540857e853ea54a96248eaa7a1",
+      "bytes": 12418
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_imitation (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_imitation.py",
+      "sha256": "4fe677f1fae1b14e68eafa702a9a4405d84719fff1a03e0c073701c87ef0e000",
+      "bytes": 6687
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_imitation.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_imitation.py",
+      "sha256": "4fe677f1fae1b14e68eafa702a9a4405d84719fff1a03e0c073701c87ef0e000",
+      "bytes": 6687
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_validation (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_validation.py",
+      "sha256": "fd3e88de63f268e41970558578dd4dfa2bfadeb62c0ab7cfc7ca537a4d914413",
+      "bytes": 10386
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_validation.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_validation.py",
+      "sha256": "fd3e88de63f268e41970558578dd4dfa2bfadeb62c0ab7cfc7ca537a4d914413",
+      "bytes": 10386
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/check_capacity_cap (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/check_capacity_cap.py",
+      "sha256": "f925c3c6c310ad357c1533d7fe7ed32cba2c67c7b91221a109110e7197ab2344",
+      "bytes": 9974
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/check_capacity_cap.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/check_capacity_cap.py",
+      "sha256": "f925c3c6c310ad357c1533d7fe7ed32cba2c67c7b91221a109110e7197ab2344",
+      "bytes": 9974
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/check_finite_teacher (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/check_finite_teacher.py",
+      "sha256": "49141b0c912199de811385df36afca59c841832e00e117ab19e1f0af3bd60798",
+      "bytes": 13079
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/check_finite_teacher.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/check_finite_teacher.py",
+      "sha256": "49141b0c912199de811385df36afca59c841832e00e117ab19e1f0af3bd60798",
+      "bytes": 13079
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/check_vgg_source_cap (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/check_vgg_source_cap.py",
+      "sha256": "a778db7fc17ae7d0e8f60055d6f7e6dd2c515ec65fea81a0e7536c845e19f66d",
+      "bytes": 8362
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/check_vgg_source_cap.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/check_vgg_source_cap.py",
+      "sha256": "a778db7fc17ae7d0e8f60055d6f7e6dd2c515ec65fea81a0e7536c845e19f66d",
+      "bytes": 8362
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/collect_oracle.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/collect_oracle.py",
+      "sha256": "0d835a21185a3945e8c15864445da1eb9f0ccc8ddcbf6344a8bb1de6fbc714d2",
+      "bytes": 6066
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/data.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/data.py",
+      "sha256": "dc15c65eefb3ab63fa698fed32ccd7d4584de26c7829d399494b12839ee8f035",
+      "bytes": 12227
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/diagnose_retiming.before_teacher_update.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/diagnose_retiming.before_teacher_update.py",
+      "sha256": "72c1165f6de499e992d3aaa10028311f4792cac500739d7fc75c5e32e4a3fa03",
+      "bytes": 23321
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/diagnose_retiming.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/diagnose_retiming.py",
+      "sha256": "72c1165f6de499e992d3aaa10028311f4792cac500739d7fc75c5e32e4a3fa03",
+      "bytes": 23321
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/diagnose_retiming_teacher_update (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/diagnose_retiming_teacher_update.py",
+      "sha256": "72c1165f6de499e992d3aaa10028311f4792cac500739d7fc75c5e32e4a3fa03",
+      "bytes": 23321
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/diagnose_retiming_teacher_update.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/diagnose_retiming_teacher_update.py",
+      "sha256": "72c1165f6de499e992d3aaa10028311f4792cac500739d7fc75c5e32e4a3fa03",
+      "bytes": 23321
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/eval_capacity_selector (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/eval_capacity_selector.py",
+      "sha256": "77b73a2734a0a7f8143cf4d8f862710c2f1f277ca715541f7f3447feab193692",
+      "bytes": 11232
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/eval_capacity_selector.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/eval_capacity_selector.py",
+      "sha256": "77b73a2734a0a7f8143cf4d8f862710c2f1f277ca715541f7f3447feab193692",
+      "bytes": 11232
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/eval_frozen_plan_heads (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/eval_frozen_plan_heads.py",
+      "sha256": "e03a8d75d5a84c82afc231dd2d7988870001845b6004489669d3d76db87fc2d1",
+      "bytes": 9548
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/eval_frozen_plan_heads.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/eval_frozen_plan_heads.py",
+      "sha256": "e03a8d75d5a84c82afc231dd2d7988870001845b6004489669d3d76db87fc2d1",
+      "bytes": 9548
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/finetune_plan_heads (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/finetune_plan_heads.py",
+      "sha256": "c778298662e012ddc5a5b6b8bc1e20f470901610b84001ade9fe1d514047419a",
+      "bytes": 16558
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/finetune_plan_heads.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/finetune_plan_heads.py",
+      "sha256": "c778298662e012ddc5a5b6b8bc1e20f470901610b84001ade9fe1d514047419a",
+      "bytes": 16558
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/lif_resnet18.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/lif_resnet18.py",
+      "sha256": "bd2ee82aed738f2bbbe394de6ba225c4ec84794646ff90dc8e55edf3fe659088",
+      "bytes": 4220
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/lif_simplenet.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/lif_simplenet.py",
+      "sha256": "1be619ab3f0e5061056a0de8005df79b8c4b485e307c3e324395ee3b91c453b4",
+      "bytes": 1882
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/lif_vggsnn.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/lif_vggsnn.py",
+      "sha256": "9d879e2e288779594fb99c3030c890ed900df8bde38bfa12b7ce66c4a45dd449",
+      "bytes": 2569
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/retiming.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/retiming.py",
+      "sha256": "ef1c8c04ab21080626f3d6034cc367e76797014a53d7254c7f53366414a1ac9f",
+      "bytes": 11692
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/run_aligned_dagger (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/run_aligned_dagger.py",
+      "sha256": "f96ef0a2fe9985b1c6b3be43207eb92d92267347c232dcb3dea4b2367554ca18",
+      "bytes": 22850
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/run_aligned_dagger.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/run_aligned_dagger.py",
+      "sha256": "f96ef0a2fe9985b1c6b3be43207eb92d92267347c232dcb3dea4b2367554ca18",
+      "bytes": 22850
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/run_capacity_dagger (1).py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/run_capacity_dagger.py",
+      "sha256": "fc60c8a26f2706834ec1e7e619ecd6a317ee86690d3ef7691e412ad49067550d",
+      "bytes": 6452
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/run_capacity_dagger.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/run_capacity_dagger.py",
+      "sha256": "fc60c8a26f2706834ec1e7e619ecd6a317ee86690d3ef7691e412ad49067550d",
+      "bytes": 6452
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/run_cifar_colab.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/run_cifar_colab.py",
+      "sha256": "7beb5546a87c967b5283c8bcaac49e68f4d6ecda4847a35763fdbd25f643afc5",
+      "bytes": 6426
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/run_gesture_v2.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/run_gesture_v2.py",
+      "sha256": "2ed541d29e7051a577958bb81b3f0e7a570ef5e70594f9f8972f6d3feb33d45f",
+      "bytes": 5989
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/run_strong.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/run_strong.py",
+      "sha256": "faae3196cca023141760ea9f31e0f425b338d802d8ac0960dda83ff440aceb32",
+      "bytes": 9772
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/selector.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/selector.py",
+      "sha256": "8240a94fafeac74e04acdd1a7920724db878eae99e269dd9527d3f0a2076ace1",
+      "bytes": 6096
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_aligned_dagger.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_aligned_dagger.py",
+      "sha256": "7d38901566e66d4e3bb5a2b8eb934a5e3a1b112955132fab716503a9b3fbe278",
+      "bytes": 5971
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_aligned_imitation.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_aligned_imitation.py",
+      "sha256": "7eb15c2e89a59540b7dc60dddefc0f202768b1729288494562489c297a654ff5",
+      "bytes": 3032
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_aligned_validation.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_aligned_validation.py",
+      "sha256": "6d52a37d56ae46463c1d579cf55649889c3b42e363cd5f20f340ba007680147f",
+      "bytes": 2129
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_capacity_cap.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_capacity_cap.py",
+      "sha256": "775b2077d96ef9b3c630a5a452993af88cec4c5035c197d1e7d9420d3f5eda38",
+      "bytes": 1920
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_capacity_dagger.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_capacity_dagger.py",
+      "sha256": "106abe3242ac199b365699c9d018043234ff7c4dd25acd3f6e31855b44ab482a",
+      "bytes": 4201
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_capacity_selector.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_capacity_selector.py",
+      "sha256": "c43056b00ec6c0001ad34e5973e04fd97066fbf9c2939eb1706ce4d8e71a920c",
+      "bytes": 6391
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_diagnose_retiming.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_diagnose_retiming.py",
+      "sha256": "de9af469251e1b9f5b85a3a02207b78e8ef13439a093edd5c9368b8dbd14864f",
+      "bytes": 9741
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_finite_teacher.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_finite_teacher.py",
+      "sha256": "5fd458858ece672f93105d9531dfb8042db995a00ab18face571f59fb8657741",
+      "bytes": 3690
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_frozen_plan_heads.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_frozen_plan_heads.py",
+      "sha256": "622a7953b0ef913b92462aa9160eaebadb82035121c18f92b642bdc57baeab72",
+      "bytes": 6621
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_plan_heads.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_plan_heads.py",
+      "sha256": "fcdd0db59a1c66660cc4a71f2157eafeab817903346ee78a8fd8ff14a693398e",
+      "bytes": 6720
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_v2.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_v2.py",
+      "sha256": "58d4129c4322d73c04cbced1e3b62af416983a3c2f2c8b9317d6ecbcf8fcde99",
+      "bytes": 9532
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/test_vgg_source_cap.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/test_vgg_source_cap.py",
+      "sha256": "e7e70afdade66ec3b7fe0a79a57068ac6c1109564ab2afaf50cc2d714da0220a",
+      "bytes": 2609
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/time_order_probe.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/time_order_probe.py",
+      "sha256": "22d6fa80700661e6332cfcf51a7ce25bc3c2369419e2d35fa7a330abbeb61dd1",
+      "bytes": 7536
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/train_selector.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/train_selector.py",
+      "sha256": "efd7165d0d20f317d91f67b7bd4de8961b80c0c631de7928b3cef79d2330ae7e",
+      "bytes": 6965
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/train_victim.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/train_victim.py",
+      "sha256": "3f59ab7b90ba3e7ba364bf96d70df5dd58351f714215cd64c560e281b8b13a30",
+      "bytes": 7769
+    },
+    {
+      "source_archive_path": "colab_version2/archives/gesture_final_20261105_185406/victim.py",
+      "repository_path": "colab_version2/archives/gesture_final_20261105_185406/victim.py",
+      "sha256": "a5e5d1762bdf199341b65437cef67ba9356322caf10ceaf4eb625d9771316816",
+      "bytes": 13785
+    },
+    {
+      "source_archive_path": "spikeAttack/COLAB_gesture_state_aware.md",
+      "repository_path": "spikeAttack/COLAB_gesture_state_aware.md",
+      "sha256": "443f626adc507eda7b3d1d8a483f960bead60cb1dcb6b9f67f122126d6cd8404",
+      "bytes": 3046
+    },
+    {
+      "source_archive_path": "spikeAttack/COLAB_gesture_tiny_selector.md",
+      "repository_path": "spikeAttack/COLAB_gesture_tiny_selector.md",
+      "sha256": "6fdcee8d107cb5da05bfaec6eb8727e08cdd2a84e160586665cfee217497e6ed",
+      "bytes": 1604
+    },
+    {
+      "source_archive_path": "spikeAttack/README.md",
+      "repository_path": "spikeAttack/README.md",
+      "sha256": "a89c1d3e0b92902cb1111ab36c5b8a19486f6702ee0231d7fe8ec38b0085f866",
+      "bytes": 2280
+    },
+    {
+      "source_archive_path": "spikeAttack/analyze_reloc_flow.py",
+      "repository_path": "spikeAttack/analyze_reloc_flow.py",
+      "sha256": "946dcd6004cdc365d1b711b62f56acf29b766cedc1768a89d013a33e61eb3821",
+      "bytes": 5893
+    },
+    {
+      "source_archive_path": "spikeAttack/attack_lif_selector_fourcol.py",
+      "repository_path": "spikeAttack/attack_lif_selector_fourcol.py",
+      "sha256": "e037ed2bc4376a972d0c0b3fed260c98a9507119a42bc340cb17034f486df632",
+      "bytes": 4724
+    },
+    {
+      "source_archive_path": "spikeAttack/attack_plif_neuspike_nmnist.py",
+      "repository_path": "spikeAttack/attack_plif_neuspike_nmnist.py",
+      "sha256": "8a690db5a493504959f1e8406715c63585b307447f009511c13d9b39412f9091",
+      "bytes": 17156
+    },
+    {
+      "source_archive_path": "spikeAttack/attack_plif_temporal_sparse_cifar10dvs.py",
+      "repository_path": "spikeAttack/attack_plif_temporal_sparse_cifar10dvs.py",
+      "sha256": "a52265108d66e55b0f73d32e21abd3683ae5648f5ab51d5230ec80e0fbf2e229",
+      "bytes": 127804
+    },
+    {
+      "source_archive_path": "spikeAttack/collect_lif_oracle_dest.py",
+      "repository_path": "spikeAttack/collect_lif_oracle_dest.py",
+      "sha256": "af6dd0aea08721a3387b7e9d4c49ac0ff0fae3c952838f0da0e5a84ba9ef1dff",
+      "bytes": 5516
+    },
+    {
+      "source_archive_path": "spikeAttack/collect_oracle_dest.py",
+      "repository_path": "spikeAttack/collect_oracle_dest.py",
+      "sha256": "8954b9490d4d743cb7d47cd980b673725f6807621cef961aec28531924d86064",
+      "bytes": 7991
+    },
+    {
+      "source_archive_path": "spikeAttack/cost_aware_objective.py",
+      "repository_path": "spikeAttack/cost_aware_objective.py",
+      "sha256": "b6b0e00c7a8cf08cd23e54156e2df9562e48875f8a094a26057f49393f03e1fb",
+      "bytes": 8785
+    },
+    {
+      "source_archive_path": "spikeAttack/dest_selector.py",
+      "repository_path": "spikeAttack/dest_selector.py",
+      "sha256": "ca679f5e3f67c88275e796dc947e2a556a89febef49db32ae25ac68aa99244be",
+      "bytes": 5813
+    },
+    {
+      "source_archive_path": "spikeAttack/early_exit_evaluation.py",
+      "repository_path": "spikeAttack/early_exit_evaluation.py",
+      "sha256": "9f28bab3aab685349faa7eadb02c0071bea5b76d4068ffaf7b8318bed843b57f",
+      "bytes": 7009
+    },
+    {
+      "source_archive_path": "spikeAttack/eval_lif_resnet18_cifar10dvs.py",
+      "repository_path": "spikeAttack/eval_lif_resnet18_cifar10dvs.py",
+      "sha256": "e2ba85e5c766a610024addaf09bc1bce25c378711e3b2585d190149c3b8f5eae",
+      "bytes": 5547
+    },
+    {
+      "source_archive_path": "spikeAttack/evaluate_attacks.py",
+      "repository_path": "spikeAttack/evaluate_attacks.py",
+      "sha256": "f2963e36b3e501f2db197a2af62a8b4a6935d2adb70e5ef79619b70e16cdcf68",
+      "bytes": 12961
+    },
+    {
+      "source_archive_path": "spikeAttack/evaluate_minibatch.py",
+      "repository_path": "spikeAttack/evaluate_minibatch.py",
+      "sha256": "e7139b7b61863df654a540bd4a03fcd40f64e38b5532de93e85f56eb7e4b3fc8",
+      "bytes": 1409
+    },
+    {
+      "source_archive_path": "spikeAttack/fgsm.py",
+      "repository_path": "spikeAttack/fgsm.py",
+      "sha256": "01cf5bb1ca426c2319a4c33d372655683917543d26430b30d0b33c3136c617cb",
+      "bytes": 2125
+    },
+    {
+      "source_archive_path": "spikeAttack/input_gradient_calculation.py",
+      "repository_path": "spikeAttack/input_gradient_calculation.py",
+      "sha256": "57ceb578789d81261b2365b93d5a406f9da400c45ea88892123ddeaf147b9664",
+      "bytes": 8169
+    },
+    {
+      "source_archive_path": "spikeAttack/layerwise_spikeattack_analysis.py",
+      "repository_path": "spikeAttack/layerwise_spikeattack_analysis.py",
+      "sha256": "248512ba44c4cf8e913215db36db3c423bb1fb0af92613c694c3ef662eeb4cfc",
+      "bytes": 57500
+    },
+    {
+      "source_archive_path": "spikeAttack/lif_dest_features.py",
+      "repository_path": "spikeAttack/lif_dest_features.py",
+      "sha256": "90d6c40fbf138816783dcf2beeb4e43d618c03217b8a15b7cdeacd71acc8ebec",
+      "bytes": 2214
+    },
+    {
+      "source_archive_path": "spikeAttack/lif_resnet18.py",
+      "repository_path": "spikeAttack/lif_resnet18.py",
+      "sha256": "85115b3c8489f736d37807fa841db52199cce56778d9dc5ac2f339c862985fd4",
+      "bytes": 4105
+    },
+    {
+      "source_archive_path": "spikeAttack/lif_vggsnn.py",
+      "repository_path": "spikeAttack/lif_vggsnn.py",
+      "sha256": "de30600ed96186ab3e4a1d3961dc1ee5c986fd15684028d983dcaafb78b4cb56",
+      "bytes": 4293
+    },
+    {
+      "source_archive_path": "spikeAttack/make_phase3_main_table.py",
+      "repository_path": "spikeAttack/make_phase3_main_table.py",
+      "sha256": "83581105eada725b7d26b3d821f174153a7db949bad506151ba394bf913f810f",
+      "bytes": 11356
+    },
+    {
+      "source_archive_path": "spikeAttack/model_loader.py",
+      "repository_path": "spikeAttack/model_loader.py",
+      "sha256": "99e67f43bc8318c979d23305f8ff5f64854b8bccc310c450c53a4f5abcfd88ef",
+      "bytes": 14661
+    },
+    {
+      "source_archive_path": "spikeAttack/neuspike_objective.py",
+      "repository_path": "spikeAttack/neuspike_objective.py",
+      "sha256": "edf36a79195982a06d8b673c3c24a37ba66e068102341ab9b33d16adadd4844b",
+      "bytes": 8319
+    },
+    {
+      "source_archive_path": "spikeAttack/nmnist_dataset.py",
+      "repository_path": "spikeAttack/nmnist_dataset.py",
+      "sha256": "9bcafa43f44c99c582fd8191c28676e2f97094708a73a8e4f7211cc28f438f72",
+      "bytes": 5177
+    },
+    {
+      "source_archive_path": "spikeAttack/nn_models.py",
+      "repository_path": "spikeAttack/nn_models.py",
+      "sha256": "1906a172a96dd6187487b228cbf731f6ca3830c497e4040b68db36fdc08bd680",
+      "bytes": 19390
+    },
+    {
+      "source_archive_path": "spikeAttack/nn_models_ext.py",
+      "repository_path": "spikeAttack/nn_models_ext.py",
+      "sha256": "570b06b24660e43c8e9a7c67df5c2754bfc429b1f87987a57df1fa886886306d",
+      "bytes": 18621
+    },
+    {
+      "source_archive_path": "spikeAttack/pgd.py",
+      "repository_path": "spikeAttack/pgd.py",
+      "sha256": "b2af5d21880bc4e32d52a7d8172e70f3f923f776e6ebec93ec4db239e4779d5b",
+      "bytes": 3155
+    },
+    {
+      "source_archive_path": "spikeAttack/plif_state_score.py",
+      "repository_path": "spikeAttack/plif_state_score.py",
+      "sha256": "a12a48b189892af0c266d5c4d004745923490097f265cfe7f53adaca3dc2f791",
+      "bytes": 8548
+    },
+    {
+      "source_archive_path": "spikeAttack/plot_rho_sweep.py",
+      "repository_path": "spikeAttack/plot_rho_sweep.py",
+      "sha256": "842bd18f83b0e12a00cfe0624dec5c15718e62a456985ae55017ddbab395463b",
+      "bytes": 5239
+    },
+    {
+      "source_archive_path": "spikeAttack/results_phase3_main_table.md",
+      "repository_path": "spikeAttack/results_phase3_main_table.md",
+      "sha256": "93bbf5f3513626bb5d629b632a96e98d249affb054b1826e4d1177016e354b1d",
+      "bytes": 616
+    },
+    {
+      "source_archive_path": "spikeAttack/run_dest_ablation_pct.py",
+      "repository_path": "spikeAttack/run_dest_ablation_pct.py",
+      "sha256": "a2ea9e0c3b73d27488cf0da99a4f352d4dc7c2614d8adbc6c92015f62f9f17f4",
+      "bytes": 8087
+    },
+    {
+      "source_archive_path": "spikeAttack/run_early_exit_sweep_nmnist.py",
+      "repository_path": "spikeAttack/run_early_exit_sweep_nmnist.py",
+      "sha256": "eb54f72adeae5a700d009567221891d2c931843c20835f2d3cb0bd9254002fc0",
+      "bytes": 10058
+    },
+    {
+      "source_archive_path": "spikeAttack/run_gesture_same_experiments.py",
+      "repository_path": "spikeAttack/run_gesture_same_experiments.py",
+      "sha256": "05475da656d096457f79526403aa79ed47df2d634c9d9f1b04363d2ee300c6e1",
+      "bytes": 5762
+    },
+    {
+      "source_archive_path": "spikeAttack/run_gesture_state_aware.py",
+      "repository_path": "spikeAttack/run_gesture_state_aware.py",
+      "sha256": "4f46bdbb62526258598956518c6535a94c0ac5401b4ac2ce4282207ae97d7e62",
+      "bytes": 8657
+    },
+    {
+      "source_archive_path": "spikeAttack/run_gesture_tiny_selector.py",
+      "repository_path": "spikeAttack/run_gesture_tiny_selector.py",
+      "sha256": "71c7abd53abd163c16d97969cab02255879d2f801d1fd8e87060451e32ab1fc9",
+      "bytes": 12411
+    },
+    {
+      "source_archive_path": "spikeAttack/run_hybrid_lambda_sweep.py",
+      "repository_path": "spikeAttack/run_hybrid_lambda_sweep.py",
+      "sha256": "68e9b5f4793ae2409f9d897e625719c0629e4c17e3a7ad844a518f5df663092e",
+      "bytes": 5653
+    },
+    {
+      "source_archive_path": "spikeAttack/run_lif_resnet18_adaptive_smoke.py",
+      "repository_path": "spikeAttack/run_lif_resnet18_adaptive_smoke.py",
+      "sha256": "35c1a8b72cdcbe30c8089ca175faa5a53af28212cce58877fbb175b46b4328fb",
+      "bytes": 15348
+    },
+    {
+      "source_archive_path": "spikeAttack/run_lif_resnet18_tiny_selector.py",
+      "repository_path": "spikeAttack/run_lif_resnet18_tiny_selector.py",
+      "sha256": "ffc2be69f44c1a2ae09f0618199b3a1c46711d0dfb0ca305da142e982fc9eee8",
+      "bytes": 5330
+    },
+    {
+      "source_archive_path": "spikeAttack/run_measure_reloc_scale.py",
+      "repository_path": "spikeAttack/run_measure_reloc_scale.py",
+      "sha256": "44eed5b03dcca1ba301914d35418cc5ecb8a94586a6c845f1cda1185e87d4aab",
+      "bytes": 16201
+    },
+    {
+      "source_archive_path": "spikeAttack/run_obj_tw_compare.py",
+      "repository_path": "spikeAttack/run_obj_tw_compare.py",
+      "sha256": "40e1d80e56421cb052902f9c48c62626feffe6559126492cd9b17e099a1076ef",
+      "bytes": 5157
+    },
+    {
+      "source_archive_path": "spikeAttack/run_phase1_budget_sweep.py",
+      "repository_path": "spikeAttack/run_phase1_budget_sweep.py",
+      "sha256": "da51d0c90c3391f501a0ee177e9b42d2ff87a6990d9dd6311bff2e891b55b178",
+      "bytes": 7335
+    },
+    {
+      "source_archive_path": "spikeAttack/run_phase1_equal_budget.py",
+      "repository_path": "spikeAttack/run_phase1_equal_budget.py",
+      "sha256": "c725947d83f3f2b5dc1ce966ca41f0fa7a6275bc66526608c6834fdcec6c5424",
+      "bytes": 9626
+    },
+    {
+      "source_archive_path": "spikeAttack/run_phase2_relocation_ab.py",
+      "repository_path": "spikeAttack/run_phase2_relocation_ab.py",
+      "sha256": "a7e7e445a84188b431986059e4cdec71aa88b6ec23fe5a0022e58c15bf9074f9",
+      "bytes": 8549
+    },
+    {
+      "source_archive_path": "spikeAttack/run_phase3_adaptive_reloc.py",
+      "repository_path": "spikeAttack/run_phase3_adaptive_reloc.py",
+      "sha256": "fbf6a0da0f339470bfadec66cd1e1c75abe1dfc0d6553e0b182b44727973af6f",
+      "bytes": 14428
+    },
+    {
+      "source_archive_path": "spikeAttack/run_script.sh",
+      "repository_path": "spikeAttack/run_script.sh",
+      "sha256": "ad40db31ca0a2d5fe6efebdf3723055d0c78162b46affcf04d62a8d537b3a3bb",
+      "bytes": 961
+    },
+    {
+      "source_archive_path": "spikeAttack/run_sparse_sparsity_sweep.py",
+      "repository_path": "spikeAttack/run_sparse_sparsity_sweep.py",
+      "sha256": "741bae2c69efddb73d65d92dc58a5eb45f81001e7c71c0734763b71c70fdd088",
+      "bytes": 5368
+    },
+    {
+      "source_archive_path": "spikeAttack/run_static_cifar10_tw_control.py",
+      "repository_path": "spikeAttack/run_static_cifar10_tw_control.py",
+      "sha256": "737cf543233a713a358b460ba1977161977d0b7a57af42d33f4d2d912a5a08bc",
+      "bytes": 10402
+    },
+    {
+      "source_archive_path": "spikeAttack/run_tw_early_gamma_sweep.py",
+      "repository_path": "spikeAttack/run_tw_early_gamma_sweep.py",
+      "sha256": "2c99a46f8d746df254ada3b166479839f853348e571173e95a7b07e015963fcd",
+      "bytes": 5732
+    },
+    {
+      "source_archive_path": "spikeAttack/run_tw_followup.py",
+      "repository_path": "spikeAttack/run_tw_followup.py",
+      "sha256": "7ce8f09a5185f5bca3a6c648e475a774e6f904ed1cf6cc90bec05ca4e8553516",
+      "bytes": 7100
+    },
+    {
+      "source_archive_path": "spikeAttack/run_unlocked_temporal_amp.py",
+      "repository_path": "spikeAttack/run_unlocked_temporal_amp.py",
+      "sha256": "418eb8e6f8368fce22d52a04c045f57d5e1a221eaaf362cb2572f0e163c300bb",
+      "bytes": 6924
+    },
+    {
+      "source_archive_path": "spikeAttack/show_selector_results.py",
+      "repository_path": "spikeAttack/show_selector_results.py",
+      "sha256": "f792a61960adf1334f3dbbcad9abe830ca9c4bac5a601ed7bd48f53f14ba9061",
+      "bytes": 4233
+    },
+    {
+      "source_archive_path": "spikeAttack/sparse.py",
+      "repository_path": "spikeAttack/sparse.py",
+      "sha256": "bd202c3f39bf624318671c7b6587043a04ed2f0102dcf489d7eb27feb0cb6b5d",
+      "bytes": 5864
+    },
+    {
+      "source_archive_path": "spikeAttack/tco_objective.py",
+      "repository_path": "spikeAttack/tco_objective.py",
+      "sha256": "99f7d010e1da719ad6d0506b627b06ec4656965b6778f33ae2e1d0829507bb28",
+      "bytes": 5833
+    },
+    {
+      "source_archive_path": "spikeAttack/temporal_mask.py",
+      "repository_path": "spikeAttack/temporal_mask.py",
+      "sha256": "cdc776b280a40aa53cb86048a268020631b1cf0255a249c8acf959e1763271df",
+      "bytes": 2119
+    },
+    {
+      "source_archive_path": "spikeAttack/test_dest_selector.py",
+      "repository_path": "spikeAttack/test_dest_selector.py",
+      "sha256": "1ea785a27aecdb8d345445cb428cec6fef47a10a710994e13f34acc5fee40913",
+      "bytes": 929
+    },
+    {
+      "source_archive_path": "spikeAttack/test_early_exit_nmnist.py",
+      "repository_path": "spikeAttack/test_early_exit_nmnist.py",
+      "sha256": "d21f526f3bd673b15bb74ebdc7dad8b1b914dd43fed486493ded779b1777957e",
+      "bytes": 5590
+    },
+    {
+      "source_archive_path": "spikeAttack/test_plif_state_score.py",
+      "repository_path": "spikeAttack/test_plif_state_score.py",
+      "sha256": "2cd2285206daedab907138ecd153ca4880f7af3806dec20b6f252eb0ac3a8a85",
+      "bytes": 2793
+    },
+    {
+      "source_archive_path": "spikeAttack/timestep_logit_tracker.py",
+      "repository_path": "spikeAttack/timestep_logit_tracker.py",
+      "sha256": "8eda5daf43002cbe9b0e49ac590ed4e89e371f1f51ee494bcf0f48bdcf856dde",
+      "bytes": 2427
+    },
+    {
+      "source_archive_path": "spikeAttack/train_dest_selector.py",
+      "repository_path": "spikeAttack/train_dest_selector.py",
+      "sha256": "ab90fb21038e822c77edd85bcabf690210cd1aa19acb5bc24a06f92bc1e3e745",
+      "bytes": 6334
+    },
+    {
+      "source_archive_path": "spikeAttack/train_lif_resnet18_dvs128gesture.py",
+      "repository_path": "spikeAttack/train_lif_resnet18_dvs128gesture.py",
+      "sha256": "aea54849accf759a787c4a81ef55836fdc9b320053a8c3846811c36f3051aa42",
+      "bytes": 13599
+    },
+    {
+      "source_archive_path": "spikeAttack/utils.py",
+      "repository_path": "spikeAttack/utils.py",
+      "sha256": "8feb0001d62a633fc34a0ea9133bd882d6b68a1725a92b54d03e6943a2f23a53",
+      "bytes": 6569
+    },
+    {
+      "source_archive_path": "spikeAttack/validate_cifar10dvs_legacy_quick.py",
+      "repository_path": "spikeAttack/validate_cifar10dvs_legacy_quick.py",
+      "sha256": "8e7eefe65dfe89fb909bf3aa259012fa365b6257390a16f5a009b3e16cd211ac",
+      "bytes": 10626
+    },
+    {
+      "source_archive_path": "spikeAttack/validate_gesture_frame_sources.py",
+      "repository_path": "spikeAttack/validate_gesture_frame_sources.py",
+      "sha256": "ac4a8bc2aa6962332069d3e4e987b2f1a6bb589a994aaa5c285824073b0b1313",
+      "bytes": 16406
+    },
+    {
+      "source_archive_path": "spikeAttack/validate_gesture_input_variants.py",
+      "repository_path": "spikeAttack/validate_gesture_input_variants.py",
+      "sha256": "2b763f149fa632b8acdd237967489eb2af607884a0a6dc27d6e605cbee7ef231",
+      "bytes": 3941
+    },
+    {
+      "source_archive_path": "spikeAttack/verify_spike_stochasticity.py",
+      "repository_path": "spikeAttack/verify_spike_stochasticity.py",
+      "sha256": "f565ae1b6d2ebbebefe52d79a3855c57b62995ad5227d045c3a151b4a7e9599a",
+      "bytes": 7988
+    },
+    {
+      "source_archive_path": "plif-snn/models.py",
+      "repository_path": "plif-snn/models.py",
+      "sha256": "6aa8d9e7fe46f3b1867b3c013428fcd9c4e383531fe79715b3294e0a062c1091",
+      "bytes": 15103
+    },
+    {
+      "source_archive_path": "plif-snn/train.py",
+      "repository_path": "plif-snn/train.py",
+      "sha256": "dc14d82c8c2523204454ffe942f16b7a6f773cecf619673e2caca63dd33a8f53",
+      "bytes": 16818
+    },
+    {
+      "source_archive_path": "plif-snn/train_val.py",
+      "repository_path": "plif-snn/train_val.py",
+      "sha256": "51d3d4f41ebedcf70ce1d40f34d716c3c7bd2d6e80862744a700d67c7a8873da",
+      "bytes": 18328
+    },
+    {
+      "source_archive_path": "plif-snn/사용전안내.md",
+      "repository_path": "plif-snn/사용전안내.md",
+      "sha256": "5629e43f80e2f24601f277f2cae1a1d068a4bcae8de224c799a823d3432e20f8",
+      "bytes": 227
+    }
+  ],
+  "identical_numbered_copies": [
+    {
+      "original_path": "colab_version2/audit_aligned_imitation (1).py",
+      "retained_path": "colab_version2/audit_aligned_imitation.py",
+      "sha256": "4fe677f1fae1b14e68eafa702a9a4405d84719fff1a03e0c073701c87ef0e000"
+    },
+    {
+      "original_path": "colab_version2/audit_aligned_validation (1).py",
+      "retained_path": "colab_version2/audit_aligned_validation.py",
+      "sha256": "fd3e88de63f268e41970558578dd4dfa2bfadeb62c0ab7cfc7ca537a4d914413"
+    },
+    {
+      "original_path": "colab_version2/check_capacity_cap (1).py",
+      "retained_path": "colab_version2/check_capacity_cap.py",
+      "sha256": "f925c3c6c310ad357c1533d7fe7ed32cba2c67c7b91221a109110e7197ab2344"
+    },
+    {
+      "original_path": "colab_version2/check_finite_teacher (1).py",
+      "retained_path": "colab_version2/check_finite_teacher.py",
+      "sha256": "49141b0c912199de811385df36afca59c841832e00e117ab19e1f0af3bd60798"
+    },
+    {
+      "original_path": "colab_version2/check_nmnist_verified_teacher (1).py",
+      "retained_path": "colab_version2/check_nmnist_verified_teacher.py",
+      "sha256": "4e982849a77392343a7548a957e75ab7a85096585a4e181519803c4256907e55"
+    },
+    {
+      "original_path": "colab_version2/check_vgg_source_cap (1).py",
+      "retained_path": "colab_version2/check_vgg_source_cap.py",
+      "sha256": "a778db7fc17ae7d0e8f60055d6f7e6dd2c515ec65fea81a0e7536c845e19f66d"
+    },
+    {
+      "original_path": "colab_version2/continue_nmnist_measured (1).py",
+      "retained_path": "colab_version2/continue_nmnist_measured.py",
+      "sha256": "7e729569f32f2c025bd4ce7e0e105493ab51c31ea4bd85c9ce43eea32c15552d"
+    },
+    {
+      "original_path": "colab_version2/diagnose_nmnist_vgg_steps (1).py",
+      "retained_path": "colab_version2/diagnose_nmnist_vgg_steps.py",
+      "sha256": "7c355e609a18d21e73b30068f23521e7a0c256fb28e8516cf7d63d784a695185"
+    },
+    {
+      "original_path": "colab_version2/diagnose_retiming_teacher_update (1).py",
+      "retained_path": "colab_version2/diagnose_retiming_teacher_update.py",
+      "sha256": "72c1165f6de499e992d3aaa10028311f4792cac500739d7fc75c5e32e4a3fa03"
+    },
+    {
+      "original_path": "colab_version2/eval_capacity_selector (1).py",
+      "retained_path": "colab_version2/eval_capacity_selector.py",
+      "sha256": "77b73a2734a0a7f8143cf4d8f862710c2f1f277ca715541f7f3447feab193692"
+    },
+    {
+      "original_path": "colab_version2/eval_frozen_plan_heads (1).py",
+      "retained_path": "colab_version2/eval_frozen_plan_heads.py",
+      "sha256": "e03a8d75d5a84c82afc231dd2d7988870001845b6004489669d3d76db87fc2d1"
+    },
+    {
+      "original_path": "colab_version2/finetune_plan_heads (1).py",
+      "retained_path": "colab_version2/finetune_plan_heads.py",
+      "sha256": "c778298662e012ddc5a5b6b8bc1e20f470901610b84001ade9fe1d514047419a"
+    },
+    {
+      "original_path": "colab_version2/probe_resnet_capacity (1).py",
+      "retained_path": "colab_version2/probe_resnet_capacity.py",
+      "sha256": "d63c399a097b9c72de89ec242bede3bb38c6add7d8a9a331ace5f45f51aeef81"
+    },
+    {
+      "original_path": "colab_version2/run_aligned_dagger (1).py",
+      "retained_path": "colab_version2/run_aligned_dagger.py",
+      "sha256": "f96ef0a2fe9985b1c6b3be43207eb92d92267347c232dcb3dea4b2367554ca18"
+    },
+    {
+      "original_path": "colab_version2/run_capacity_dagger (1).py",
+      "retained_path": "colab_version2/run_capacity_dagger.py",
+      "sha256": "fc60c8a26f2706834ec1e7e619ecd6a317ee86690d3ef7691e412ad49067550d"
+    },
+    {
+      "original_path": "colab_version2/run_nmnist_plan_heads (1).py",
+      "retained_path": "colab_version2/run_nmnist_plan_heads.py",
+      "sha256": "27a97a081433f279c23d164456c6687c2f00299c3a969f0adee394e09824da45"
+    },
+    {
+      "original_path": "colab_version2/run_resnet_plan_heads (1).py",
+      "retained_path": "colab_version2/run_resnet_plan_heads.py",
+      "sha256": "3b1bc73f6f9f31b23cdd7a5c12a4cd5ab4ab6ee858d36eef6909f035a7659c27"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_imitation (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_imitation.py",
+      "sha256": "4fe677f1fae1b14e68eafa702a9a4405d84719fff1a03e0c073701c87ef0e000"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_validation (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/audit_aligned_validation.py",
+      "sha256": "fd3e88de63f268e41970558578dd4dfa2bfadeb62c0ab7cfc7ca537a4d914413"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/check_capacity_cap (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/check_capacity_cap.py",
+      "sha256": "f925c3c6c310ad357c1533d7fe7ed32cba2c67c7b91221a109110e7197ab2344"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/check_finite_teacher (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/check_finite_teacher.py",
+      "sha256": "49141b0c912199de811385df36afca59c841832e00e117ab19e1f0af3bd60798"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/check_vgg_source_cap (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/check_vgg_source_cap.py",
+      "sha256": "a778db7fc17ae7d0e8f60055d6f7e6dd2c515ec65fea81a0e7536c845e19f66d"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/diagnose_retiming_teacher_update (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/diagnose_retiming_teacher_update.py",
+      "sha256": "72c1165f6de499e992d3aaa10028311f4792cac500739d7fc75c5e32e4a3fa03"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/eval_capacity_selector (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/eval_capacity_selector.py",
+      "sha256": "77b73a2734a0a7f8143cf4d8f862710c2f1f277ca715541f7f3447feab193692"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/eval_frozen_plan_heads (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/eval_frozen_plan_heads.py",
+      "sha256": "e03a8d75d5a84c82afc231dd2d7988870001845b6004489669d3d76db87fc2d1"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/finetune_plan_heads (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/finetune_plan_heads.py",
+      "sha256": "c778298662e012ddc5a5b6b8bc1e20f470901610b84001ade9fe1d514047419a"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/run_aligned_dagger (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/run_aligned_dagger.py",
+      "sha256": "f96ef0a2fe9985b1c6b3be43207eb92d92267347c232dcb3dea4b2367554ca18"
+    },
+    {
+      "original_path": "colab_version2/archives/gesture_final_20261105_185406/run_capacity_dagger (1).py",
+      "retained_path": "colab_version2/archives/gesture_final_20261105_185406/run_capacity_dagger.py",
+      "sha256": "fc60c8a26f2706834ec1e7e619ecd6a317ee86690d3ef7691e412ad49067550d"
+    }
+  ],
+  "notebook_script_extraction": [
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 5,
+      "variable": "DIAGNOSTIC",
+      "repository_path": "experiments/notebook_scripts/cell_005_diagnostic.py",
+      "sha256": "e61ec61b21ad8c0c9ef29a841664e6e942477515fbb147f4c5206fa620ed3cc9"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 6,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_006_experiment.py",
+      "sha256": "d9b548c53fccc9546fcb0d37f403a7643e8ecc3060791bc34a4f6ad42491cf37"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 7,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_007_experiment.py",
+      "sha256": "c5822bc37d642de0d8d72b92dd2809365e60f3f098462500acddff8cdce9941d"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 8,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_008_experiment.py",
+      "sha256": "639aefb2a691cdcdb2a8a2de0d0e5c07059da738db99c996a73b975a8d38b96b"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 9,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_009_experiment.py",
+      "sha256": "0121fa01c78934b94601f8093cff103f2736a593767cf5521c2a09f48f362bda"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 10,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_010_experiment.py",
+      "sha256": "ac2a9fa8df8a9315b11007bb614bb0cb8d79a651cb99d6e24dec0aad075d501e"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 12,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_012_experiment.py",
+      "sha256": "7a2e024122ab460221e7ab0265d1d2dbf277e12a4aa4123ff06a56b8d4bf82cf"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 13,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_013_experiment.py",
+      "sha256": "742517e64d8a840562b7a6efa18f6f38b20198253e0410c957d883b622af337c"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 15,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_015_experiment.py",
+      "sha256": "75e5e1292fa298ddaf3a35bce83ea43b0031e1882f638346fa8054a445735933"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 17,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_017_experiment.py",
+      "sha256": "15f734c918825b48977d3aebf377f6c4848648a62e4519a8b0ef968a0295a255"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 18,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_018_experiment.py",
+      "sha256": "99735649949ac341e6d114329dfe104817c896c170a4cf9dfef73cff370c2f9a"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 19,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_019_experiment.py",
+      "sha256": "13ba3b7af3db35bfd8097923fd524c94cb21e0909b5a3cb1c5c426d2a148730b"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 20,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_020_experiment.py",
+      "sha256": "93bc44d4a1065623620aacd1f0ed0bf85ed6fe4646fa9aea7da9f7cd975c3e3e"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 21,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_021_experiment.py",
+      "sha256": "f17ff78ea2df8bf48a2acfb9be02769989e43c05127d223e5a755b5cfdeb1b4a"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 22,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_022_experiment.py",
+      "sha256": "2620523e12a64bed790534111d06ee1bd00b01d808092dd56b9f591d9bca7d58"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 23,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_023_experiment.py",
+      "sha256": "664659989a6e6b6c990fcd2cbef4c246289584f2f1aede98e62eb7ef6db830c2"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 24,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_024_experiment.py",
+      "sha256": "2899c9e34f508ea912b7f4b94267e57db4863d11da77473165d39dda21ba6895"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 25,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_025_experiment.py",
+      "sha256": "77a731132589edda00678334d56c80e23de2234cff9f31b82803459960b267a3"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 26,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_026_experiment.py",
+      "sha256": "c03fcb188586b6f2dc14938e98bf0c1c7850794ec8512f6e975e2bb17a6741e0"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 27,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_027_experiment.py",
+      "sha256": "aefd983efb79e1de08cf311c02470eafc4702cdd0468d7d4b856c59b04ab4c09"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 28,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_028_experiment.py",
+      "sha256": "fca406a2003541c87df553f4d334d4100136ed3a70d995a11e3ae67ef7db2c69"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 29,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_029_experiment.py",
+      "sha256": "d4b42e4b0d6527f6e60f628b9fb4729d9bcb78fe49dcf0c473c854f7ec3e209b"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 35,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_035_experiment.py",
+      "sha256": "53f7778e318e7b36e37294c1f72e8114f123207592bc88e1a12f7c7630252ba6"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 36,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_036_experiment.py",
+      "sha256": "4a9c0ac68472daf116aff0b9ce48f2672522af1a742868616cb610a1205bba51"
+    },
+    {
+      "notebook": "spikeattack1.ipynb",
+      "cell_index_zero_based": 37,
+      "variable": "EXPERIMENT",
+      "repository_path": "experiments/notebook_scripts/cell_037_experiment.py",
+      "sha256": "2374659bee6de77f6559ed489f37d6f022510ce80109c7ad2be25ec826b88c65"
+    }
+  ]
+}
