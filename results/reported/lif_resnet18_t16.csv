@@ -1,0 +1,10 @@
+dataset,model,T,n,rho,spike_increase_percent,clean_accuracy,attack_accuracy,victim_backward,provenance
+CIFAR10-DVS,ResNet-18,16,1000,0.1,7.6,0.975,0.849,0,final_reported_values
+CIFAR10-DVS,ResNet-18,16,1000,0.2,11.2,0.975,0.658,0,final_reported_values
+CIFAR10-DVS,ResNet-18,16,1000,0.3,13.4,0.975,0.548,0,final_reported_values
+DVS-Gesture,ResNet-18,16,264,0.1,9.2,0.950758,0.913,0,final_reported_values
+DVS-Gesture,ResNet-18,16,264,0.2,13.0,0.950758,0.81,0,final_reported_values
+DVS-Gesture,ResNet-18,16,264,0.3,15.0,0.950758,0.773,0,final_reported_values
+N-MNIST,ResNet-18,16,1000,0.1,5.2,0.939,0.886,0,final_reported_values
+N-MNIST,ResNet-18,16,1000,0.2,6.9,0.939,0.819,0,final_reported_values
+N-MNIST,ResNet-18,16,1000,0.3,7.7,0.939,0.751,0,final_reported_values

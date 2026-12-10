@@ -1,0 +1,10 @@
+dataset,model,T,n,rho,spike_increase_percent,provenance
+N-MNIST,ResNet-18,10,1000,0.1,2.499479,saved_notebook_output_transcription
+N-MNIST,ResNet-18,10,1000,0.2,3.829747,saved_notebook_output_transcription
+N-MNIST,ResNet-18,10,1000,0.3,4.509682,saved_notebook_output_transcription
+N-MNIST,VGG-SNN,10,1000,0.1,5.277287,saved_notebook_output_transcription
+N-MNIST,VGG-SNN,10,1000,0.2,5.094034,saved_notebook_output_transcription
+N-MNIST,VGG-SNN,10,1000,0.3,4.587105,saved_notebook_output_transcription
+N-MNIST,SimpleNet,10,1000,0.1,1.217859,saved_notebook_output_transcription
+N-MNIST,SimpleNet,10,1000,0.2,1.880939,saved_notebook_output_transcription
+N-MNIST,SimpleNet,10,1000,0.3,2.309843,saved_notebook_output_transcription

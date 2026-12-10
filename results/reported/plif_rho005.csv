@@ -1,0 +1,7 @@
+dataset,T,n,rho,method,spike_increase_percent,clean_accuracy,attack_accuracy,provenance
+DVS-Gesture,20,99,0.05,Random,-0.28519,0.9696969696969697,0.9696969696969697,saved_notebook_output_transcription
+DVS-Gesture,20,99,0.05,Tiny Selector,2.887797,0.9696969696969697,0.9595959595959596,saved_notebook_output_transcription
+DVS-Gesture,20,99,0.05,Adaptive Oracle,7.283464,0.9696969696969697,0.9494949494949495,saved_notebook_output_transcription
+CIFAR10-DVS,20,100,0.05,Random,0.829878,0.64,0.64,saved_notebook_output_transcription
+CIFAR10-DVS,20,100,0.05,Tiny Selector,4.254438,0.64,0.62,saved_notebook_output_transcription
+CIFAR10-DVS,20,100,0.05,Adaptive Oracle,7.847473,0.64,0.61,saved_notebook_output_transcription

@@ -1,0 +1,21 @@
+dataset,T,rho,method,spike_increase_percent,provenance
+DVS-Gesture,20,0.04,Tiny Selector,2.46,reported_rounded_notebook_values
+DVS-Gesture,20,0.04,Adaptive Oracle,5.64,reported_rounded_notebook_values
+DVS-Gesture,20,0.05,Tiny Selector,2.89,reported_rounded_notebook_values
+DVS-Gesture,20,0.05,Adaptive Oracle,7.28,reported_rounded_notebook_values
+DVS-Gesture,20,0.06,Tiny Selector,3.28,reported_rounded_notebook_values
+DVS-Gesture,20,0.06,Adaptive Oracle,8.92,reported_rounded_notebook_values
+DVS-Gesture,20,0.1,Tiny Selector,4.11,reported_rounded_notebook_values
+DVS-Gesture,20,0.1,Adaptive Oracle,15.42,reported_rounded_notebook_values
+DVS-Gesture,20,0.12,Tiny Selector,4.18,reported_rounded_notebook_values
+DVS-Gesture,20,0.12,Adaptive Oracle,18.6,reported_rounded_notebook_values
+CIFAR10-DVS,20,0.04,Tiny Selector,3.61,reported_rounded_notebook_values
+CIFAR10-DVS,20,0.04,Adaptive Oracle,6.4,reported_rounded_notebook_values
+CIFAR10-DVS,20,0.05,Tiny Selector,4.25,reported_rounded_notebook_values
+CIFAR10-DVS,20,0.05,Adaptive Oracle,7.85,reported_rounded_notebook_values
+CIFAR10-DVS,20,0.06,Tiny Selector,4.81,reported_rounded_notebook_values
+CIFAR10-DVS,20,0.06,Adaptive Oracle,9.26,reported_rounded_notebook_values
+CIFAR10-DVS,20,0.1,Tiny Selector,6.46,reported_rounded_notebook_values
+CIFAR10-DVS,20,0.1,Adaptive Oracle,14.54,reported_rounded_notebook_values
+CIFAR10-DVS,20,0.12,Tiny Selector,7.01,reported_rounded_notebook_values
+CIFAR10-DVS,20,0.12,Adaptive Oracle,17.01,reported_rounded_notebook_values
